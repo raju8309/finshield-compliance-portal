@@ -1,0 +1,52 @@
+<div class="dashboard-wrapper">
+    <div class="header">
+      <h1>FinShield Compliance</h1>
+    </div>
+  
+    <div class="grid-container">
+      <div class="card form-card">
+        <h2>Submit Disclosure</h2>
+        <form (ngSubmit)="onSubmit()">
+          <label>Employee Name</label>
+          <input type="text" [(ngModel)]="newDisclosure.employeeName" name="empName" required>
+  
+          <label>Type</label>
+          <select [(ngModel)]="newDisclosure.type" name="type">
+            <option value="GIFT">Vendor Gift</option>
+            <option value="TRADE">Personal Trade</option>
+            <option value="OUTSIDE_BUSINESS">Outside Business Activity</option>
+          </select>
+  
+          <label>Amount / Value ($)</label>
+          <input type="number" [(ngModel)]="newDisclosure.amount" name="amount" required>
+  
+          <label>Description</label>
+          <input type="text" [(ngModel)]="newDisclosure.description" name="desc" required>
+  
+          <button type="submit">Submit to Compliance</button>
+        </form>
+      </div>
+  
+      <div class="card data-card">
+        <h2>Recent Submissions</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Type</th>
+              <th>Amount</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let item of disclosures">
+              <td>{{item.employeeName}}</td>
+              <td>{{item.type}}</td>
+              <td>${{item.amount}}</td>
+              <td><span class="badge">{{item.status}}</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
