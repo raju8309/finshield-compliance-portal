@@ -1,15 +1,24 @@
-/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
-/* To learn more about Angular compiler options: https://angular.dev/reference/configs/angular-compiler-options. */
-{
-  "extends": "./tsconfig.json",
-  "compilerOptions": {
-    "outDir": "./out-tsc/spec",
-    "types": [
-      "vitest/globals"
-    ]
-  },
-  "include": [
-    "src/**/*.d.ts",
-    "src/**/*.spec.ts"
-  ]
-}
+FinShield: Employee Compliance Portal
+🚀 FinShield is a full-stack enterprise web application designed to automate and track employee financial and ethical disclosures, such as vendor gifts, personal trades, and outside business activities. It replaces manual spreadsheet tracking with a secure, user-friendly dashboard, ensuring compliance and transparency.
+
+🌟 Key Features
+Dynamic Angular Dashboard: A responsive and interactive frontend built with Angular and TypeScript.
+Java RESTful API: A robust backend powered by Spring Boot, providing secure and efficient data handling.
+Automated Data Binding: Seamless integration between the frontend and backend for real-time updates.
+In-Memory Database: H2 database for rapid prototyping and testing.
+🛠️ Technology Stack
+Frontend
+Angular (v16+)
+TypeScript
+HTML5/CSS3
+RxJS
+Backend
+Java 17
+Spring Boot 3.2.x
+Spring Web (REST APIs)
+Spring Data JPA (Hibernate)
+Lombok
+Database & Tools
+H2 In-Memory Database
+Maven
+NPM
